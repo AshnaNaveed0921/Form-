@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Job Application</h1>
+    <form>
+        <!-- section one  -->
+        <section>
+            <h2>Personal Information</h2>
+            <div class="row">
+                <div class="field">
+                    <label> First Name</label>
+                    <input type="text" id="firstName" placeholder="John">
+                      <span class="error" id="firstNameError">First name is required</span>
+                </div>
+                <div  class="field">
+                    <label>Last Name</label>
+                    <input type="text" id="lastName" placeholder="DOe">
+                                <span class="error" id="lastNameError">Last name is required</span>
+
+                </div>
+            </div>
+            <div class="field">
+                <label>Date Of Birth</label>
+                <input type="date" id="dob">
+            </div>
+        </section>
+        <!-- section two -->
+         <section>
+            <h2>Contact Information</h2>
+            <div class="row">
+                <div class="field">
+                    <label> Email Address</label>
+                    <input type="email"  id="email" placeholder="john.doe@example.com">
+                                <span class="error" id="emailError">Valid email is required</span>
+
+                </div>
+                <div class="field">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="(123 456-7890)">
+                                <span class="error" id="phoneError">Phone number must be at least 12 digits</span>
+
+                </div>
+            </div>
+            <div class="field">
+                <label for="Address"></label>
+                <input type="text" id="address" placeholder="1234 Elm st, Apt 56">
+            </div>
+         </section>
+         <!-- section third -->
+          <section>
+            <h2>Job Preferences</h2>
+            <!-- Position & Employment Type side by side -->
+            <div class="row">
+                <div class="field">
+                    <label>Position</label>
+                    <select id="position">
+              <option>Select position</option>
+               <option>Web development</option>
+                <option>UI/UX</option>
+                 <option>AI and data Science</option>
+                    </select>
+                                <span class="error" id="positionError">Please select a position</span>
+
+                </div>
+                <div class="field">
+                    <div class="radio-group">
+                        <label> Employment Type</label>
+                        <label><input type="radio" name="employment">Full-time</label>
+                        <label><input type="radio" name="employment">Part-time</label>
+                    </div>
+                </div>
+            </div>
+            <!-- skill option -->
+             <div class="field">
+                <label>Skills</label>
+                <div class="checkbox-group two-colums">
+                    <label><input type="checkbox" checked>Communication</label>
+                    <label><input type="checkbox" checked>Problem-Solving</label>
+                    <label><input type="checkbox" checked /> high education</label>
+                    <label><input type="checkbox" checked /> hard working</label>
+                  </div>
+             </div>
+          </section>
+          <!-- section four -->
+           <section>
+            <div class="row">
+                <div class="field"  >
+                    <label> Resume</label>
+                    <input type="file" id="resume" >
+                                <span class="error" id="resumeError">Resume is required</span>
+
+                </div>
+                <div class="field upload-button">
+                    <button type="button">Upload File</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="field">
+                    <label>Password</label>
+                    <input type="password" id="password">
+                                <span class="error" id="passwordError">Password must be at least 6 characters</span>
+
+                </div>
+                <div class="field">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword">
+                                <span class="error" id="confirmPasswordError">Passwords do not match</span>
+                </div>
+            </div>
+           </section>
+           <div class="submit-section">
+            <button type="button">Submit</button>
+           </div>
+    </form>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
